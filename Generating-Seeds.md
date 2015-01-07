@@ -26,5 +26,8 @@ If you find such a morphology, simply click the New button again to discard it. 
 
 Once you have saved an XML CPPN, you are ready to head back over to [Chromaria](https://github.com/lsoros/chromaria). 
 
+# Troubleshooting
+Need help getting started? Email Lisa: lsoros at cs.ucf.edu.
+
 
 
