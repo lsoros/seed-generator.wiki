@@ -16,6 +16,7 @@ None
 ![Initial Seed Generator screen](http://cs.ucf.edu/~lsoros/github/seed-generator/1.png)
 
 4. If you do not like the randomly-generated morphology, you can generate a new one by clicking the New button (this process may take a moment). Copies of the new morphology will also appear in the Mutations slots, though they are not actually mutated. While generating new morphologies, you may come across some degenerate morphologies that look like tiny lines or specks.If you find such a morphology, simply click the New button again to discard it. These degenerate morphologies are a result of using random search and do not indicate bugs in the software.
+
 ![A randomly-generated line morphology. Not ideal.](http://cs.ucf.edu/~lsoros/github/seed-generator/2.png)
 
 5. Once you find a morphology that you like, you can save its CPPN by clicking the Save button. **Clicking Save will always save the item in the Current Seed slot, not the contents of any other slots that may have been clicked.** A popup dialog will allow you to choose a destination for the CPPN (an XML file).
